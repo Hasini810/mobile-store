@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#d5f4e6;
+    padding:40px;
+}
+
+/* Heading */
+h1{
+    text-align:center;
+    color:#5a5a5a;
+    font-size:48px;
+    margin-bottom:30px;
+}
+
+/* Table */
+table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+    border-radius:50px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    box-shadow: #555;
+}
+
+th{
+    background:#dbeafe;
+    color:#374151;
+    padding:18px;
+    font-size:18px;
+}
+
+td{
+    padding:18px;
+    text-align:center;
+    color:#555;
+}
+
+tr:nth-child(even){
+    background:#f9fafb;
+}
+
+tr:hover{
+    background:#eef2ff;
+    transition:0.3s;
+}
+
+/* Links */
+a{
+    text-decoration:none;
+    color:#9fa0b9;
+    font-weight:bold;
+}
+
+a:hover{
+    color:#a76787;
+}
+
+/* About Section */
+.about{
+    width:80%;
+    margin:50px auto;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.about h2{
+    text-align:center;
+    color:#899ac1;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.about p{
+    line-height:1.8;
+    color:#666;
+    text-align:justify;
+    margin-bottom:15px;
+}
+
+/* Feature Cards */
+.features{
+    width:80%;
+    margin:40px auto;
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#a5a6c4;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#666;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    margin-top:40px;
+    color:#777;
+    font-size:16px;
+}
+
